@@ -12,7 +12,7 @@ def home():
     return jsonify({
         "application": "Automated Cloud Deployment System",
         "status": "Running",
-        "version": "1.0.0"
+        "version": "2.0.0"
     })
 
 @app.route("/health")
